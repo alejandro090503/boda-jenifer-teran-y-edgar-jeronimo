@@ -811,6 +811,15 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
 .cal-day::after{content:'';position:absolute;inset:-2px;border-radius:50%;border:1.5px solid var(--accent);animation:calPulse 2.4s ease-out infinite}
 @keyframes calPulse{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
 .cal-cap{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:18px 0 16px}
+
+.bank{position:relative;margin:34px auto 0;max-width:320px;padding:28px 20px 24px;border:1px solid rgba(247,231,206,.4);border-radius:4px;background:rgba(255,248,240,.07);display:flex;flex-direction:column;align-items:center;gap:6px}
+.bank::before{content:'';position:absolute;inset:7px;border:1px solid rgba(247,231,206,.16);pointer-events:none}
+.bank-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--champ)}
+.bank-name{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:24px;color:#FFF8F0;line-height:1.2;margin-top:4px}
+.bank-inst{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:18px;color:#F6EBDD}
+.bank-k{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.3em;color:var(--champ);margin-top:10px}
+.bank-clabe{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(19px,5.6vw,23px);letter-spacing:.06em;color:#FFF8F0;word-break:break-all}
+.bank .btn-copy{margin-top:12px;min-height:46px;padding:12px 22px;border-radius:999px;border:1px solid var(--champ);background:rgba(247,231,206,.14);color:var(--champ);font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
 </style>
 </head>
 <body>
@@ -1227,6 +1236,15 @@ body{background:var(--bg);color:var(--text);font-family:'Cormorant Garamond',ser
         </span>
       </button>
       <button class="ls-hint" id="lsHint" type="button" aria-controls="lsOpen">Toca para abrir</button>
+
+      <div class="bank rv">
+        <span class="bank-lbl">Transferencia</span>
+        <span class="bank-name">Jenifer Teran de Jesus</span>
+        <span class="bank-inst">Mercado Pago W</span>
+        <span class="bank-k">CLABE</span>
+        <span class="bank-clabe">722969011675227037</span>
+        <button class="btn-copy" type="button" onclick="copyText('722969011675227037')">Copiar CLABE</button>
+      </div>
     </div>
   </section>
 
